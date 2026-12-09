@@ -1,13 +1,13 @@
 // ==UserScript==
 // @name         U校园答题助手 v5（重构版）
 // @namespace    https://github.com/OnodyeX/unipus-helper
-// @version      5.3.1
+// @version      5.3.2
 // @description  识别本页所有题目（单选/多选/写作填空，支持阅读理解的整页 8 题）→ AI 作答 → 填进页面。三个开关分别控制「自动填答 / 自动提交 / 自动翻页」，默认只填不交；随时可停。
 // @author       wenliu · refactor
 // @homepageURL  https://github.com/OnodyeX/unipus-helper
 // @supportURL   https://github.com/OnodyeX/unipus-helper/issues
-// @updateURL    https://raw.githubusercontent.com/OnodyeX/unipus-helper/main/unipus-helper.user.js
-// @downloadURL  https://raw.githubusercontent.com/OnodyeX/unipus-helper/main/unipus-helper.user.js
+// @updateURL    https://fastly.jsdelivr.net/gh/OnodyeX/unipus-helper@main/unipus-helper.user.js
+// @downloadURL  https://fastly.jsdelivr.net/gh/OnodyeX/unipus-helper@main/unipus-helper.user.js
 // @match        *://*.unipus.cn/*
 // @grant        GM_xmlhttpRequest
 // @grant        GM_getValue
