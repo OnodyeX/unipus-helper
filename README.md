@@ -16,8 +16,10 @@ U校园（Unipus）练习页的油猴答题助手 **v5**：一次读取整页所
 ## 安装
 
 1. 浏览器装 [Tampermonkey](https://www.tampermonkey.net/)（或 Violentmonkey）
-2. 点这里安装脚本：[unipus-helper.user.js](https://raw.githubusercontent.com/OnodyeX/unipus-helper/main/unipus-helper.user.js)
+2. 点这里安装脚本：[unipus-helper.user.js](https://fastly.jsdelivr.net/gh/OnodyeX/unipus-helper@main/unipus-helper.user.js)
    （Tampermonkey 会自动弹出安装页；也可以在管理面板里「从 URL 安装」）
+   - 国内直连 `raw.githubusercontent.com` 经常被重置，所以安装/更新地址走 jsDelivr 镜像
+   - 镜像没刷新时（新版本刚推上去），把链接里的 `fastly` 换成 `gcore` 试一次
 3. 打开任意 `unipus.cn` 练习页，右下角出现「答题助手 v5」面板
 
 ## 使用
